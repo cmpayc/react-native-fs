@@ -63,6 +63,16 @@ Install pods as usual:
 pod install
 ```
 
+### Adding with Swift Package Manager
+
+Apps that use React Native's Swift Package Manager setup (experimental since React Native 0.87, the default for new apps since 0.89) link this library automatically on iOS. After installing it, sync the packages:
+
+```
+npx react-native spm update
+```
+
+There is no need to run `react-native spm scaffold`, and the package can't be added by URL in Xcode, because it depends on packages that React Native generates inside your app.
+
 ### Adding Manually in XCode
 
 In XCode, in the project navigator, right click Libraries ➜ Add Files to [your project's name] Go to node_modules ➜ react-native-fs and add the .xcodeproj file
